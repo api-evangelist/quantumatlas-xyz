@@ -1,4 +1,4 @@
-# Access Annapolis
+# Quantum Atlas
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,5 +64,139 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Access Annapolis is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://quantumatlas.xyz/
+Quantum Atlas provides a unified platform that connects infrastructure across AI assistants, commerce, media, and spatial computing. It enables developers to integrate with major AI assistants, card and mobile checkout systems, wearable devices, office suites, and 3D environments through a single API. The service supports automatic revenue sharing, real‑time data synchronization, and scalable deployment for enterprises and startups alike, aiming to simplify complex multi‑channel integrations and accelerate time‑to‑market for innovative applications.
+
+**Areas:** AI · Commerce · Media · Spaces · Intelligent eyewear · Business tools
+
+## Quantum Atlas on APIs.io
+
+Everything profiled for Quantum Atlas is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/quantumatlas-xyz/](https://apis.io/providers/quantumatlas-xyz/)** — or go straight to one of the APIs or properties below.
+
+### APIs (17)
+
+- [Quantum Atlas A2a API](https://apis.io/apis/quantumatlas-xyz/quantumatlas-xyz-a2a-api/) — The A2a API from Quantum Atlas, for a2a.
+- [Quantum Atlas Bazaar API](https://apis.io/apis/quantumatlas-xyz/quantumatlas-xyz-bazaar-api/) — The Bazaar API from Quantum Atlas, for bazaar.
+- [Quantum Atlas Catalog API](https://apis.io/apis/quantumatlas-xyz/quantumatlas-xyz-catalog-api/) — The Catalog API from Quantum Atlas, for catalog.
+- [Quantum Atlas Collab API](https://apis.io/apis/quantumatlas-xyz/quantumatlas-xyz-collab-api/) — The Collab API from Quantum Atlas, for collab.
+- [Quantum Atlas Embed API](https://apis.io/apis/quantumatlas-xyz/quantumatlas-xyz-embed-api/) — The Embed API from Quantum Atlas, for embed.
+- [Quantum Atlas Exchange API](https://apis.io/apis/quantumatlas-xyz/quantumatlas-xyz-exchange-api/) — The Exchange API from Quantum Atlas, for exchange.
+- [Quantum Atlas Food API](https://apis.io/apis/quantumatlas-xyz/quantumatlas-xyz-food-api/) — The Food API from Quantum Atlas, for food.
+- [Quantum Atlas Free Reference API](https://apis.io/apis/quantumatlas-xyz/quantumatlas-xyz-free-reference-api/) — The free-reference API from Quantum Atlas, for free-reference.
+- [Quantum Atlas MCP API](https://apis.io/apis/quantumatlas-xyz/quantumatlas-xyz-mcp-api/) — The Mcp API from Quantum Atlas, for mcp.
+- [Quantum Atlas Ocean City API](https://apis.io/apis/quantumatlas-xyz/quantumatlas-xyz-ocean-city-api/) — The Ocean City API from Quantum Atlas, for ocean city.
+- [Quantum Atlas Optical API](https://apis.io/apis/quantumatlas-xyz/quantumatlas-xyz-optical-api/) — The Optical API from Quantum Atlas, for optical.
+- [Quantum Atlas Provenance API](https://apis.io/apis/quantumatlas-xyz/quantumatlas-xyz-provenance-api/) — The Provenance API from Quantum Atlas, for provenance.
+- [Quantum Atlas Retail API](https://apis.io/apis/quantumatlas-xyz/quantumatlas-xyz-retail-api/) — The Retail API from Quantum Atlas, for retail.
+- [Quantum Atlas Tools API](https://apis.io/apis/quantumatlas-xyz/quantumatlas-xyz-tools-api/) — The Tools API from Quantum Atlas, for tools.
+- [Quantum Atlas Ucp API](https://apis.io/apis/quantumatlas-xyz/quantumatlas-xyz-ucp-api/) — The Ucp API from Quantum Atlas, for ucp.
+- [Quantum Atlas X402 API](https://apis.io/apis/quantumatlas-xyz/quantumatlas-xyz-x402-api/) — The X402 API from Quantum Atlas, for x402.
+- [Quantum Atlas X402 Paid API](https://apis.io/apis/quantumatlas-xyz/quantumatlas-xyz-x402-paid-api/) — The x402-paid API from Quantum Atlas, for x402-paid.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Quantum Atlas Agentic Access](https://apis.io/agentic-access/quantumatlas-xyz/quantumatlas-xyz-agentic-access/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Quantum Atlas API Rules](https://apis.io/rules/quantumatlas-xyz/quantumatlas-xyz-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Quantum Atlas Authentication](https://apis.io/security/quantumatlas-xyz/quantumatlas-xyz-authentication/)
+- [Quantum Atlas Domain Security](https://apis.io/security/quantumatlas-xyz/quantumatlas-xyz-domain-security/)
+
+#### OAuth scopes (1)
+
+The permissions the API asks for.
+
+- [Quantum Atlas Scopes](https://apis.io/scopes/quantumatlas-xyz/quantumatlas-xyz-scopes/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://quantumatlas.xyz/)
+- [API reference](https://quantumatlas.xyz/llms.txt)
+- [Blog](https://quantumatlas.xyz/blog/)
+- [Terms of service](https://quantumatlas.xyz/terms/)
+- [Privacy policy](https://quantumatlas.xyz/privacy/)
+
+## API Evangelist rating
+
+**Kin Score 41.3** — developing · rubric 0.46.0 · scored 2026-12-30
+
+| Facet | Score |
+|---|---|
+| Discoverability | 73.3 |
+| Contract quality | 47.4 |
+| Contract governance | 79.1 |
+| Operational transparency | 0.0 |
+| Developer ergonomics | 36.5 |
+| Access clarity | 17.0 |
+
+**Agent readiness 63.8** — agent-ready (gated down from agent-native)
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | verified |
+| Error Semantics | derived (partial credit) |
+| OpenAPI Examples | partial |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | documented (partial credit) |
+| Well Known Catalog | yes |
+| Consent Identity | deployed |
+| Agent Card | flavored (partial credit) |
+| Dry Run Mode | yes |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | yes |
+| Agentic Commerce | documented (partial credit) |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | served (partial credit) |
+| Oss Agent Tooling | na |
+| Cli | na |
+| Oss License Coverage | na |
+| Usage API | na |
+| MCP Registry Listing | na |
+| Model Metadata | na |
+| Per Operation Cost Declared | full |
+| Ratelimit Headers Declared | na |
+| Billing Self Service API | na |
+| Account Automation | na |
+
+**Regulatory alignment 28.1** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/quantumatlas-xyz/](https://apis.io/providers/quantumatlas-xyz/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Quantum Atlas: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/quantumatlas-xyz/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
